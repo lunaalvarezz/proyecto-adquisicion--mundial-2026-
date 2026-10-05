@@ -1,32 +1,16 @@
-\# Proyecto Mundial 2026
-
-
+# Proyecto Mundial 2026
 
 Proyecto de adquisición, tratamiento y limpieza de datos relacionados con el Mundial de Fútbol 2026.
 
+## Contenido
 
+- Datos originales en formato CSV.
+- Código Python para la creación y limpieza de los DataFrames.
+- Datos finales procesados en formato Excel:
+  - partidosWC26.xlsx
+  - eventosWC26.xlsx
+  - jugadoresWC2026.xlsx
 
-\## Contenido
+## Código principal
 
-
-
-\- Datos originales en formato CSV.
-
-\- Código Python para la creación y limpieza de los DataFrames.
-
-\- Datos finales procesados en formato Excel:
-
-&#x20; - partidosWC26.xlsx
-
-&#x20; - eventosWC26.xlsx
-
-&#x20; - jugadoresWC2026.xlsx
-
-
-
-\## Código principal
-
-
-
-El archivo `creacion\_partidos\_eventos\_jugadores.py` contiene el código utilizado para crear, limpiar e imputar los datos de partidos, eventos y jugadores.
-
+El archivo `creacion_partidos_eventos_jugadores.py` contiene el código utilizado para crear, limpiar e imputar los datos de partidos, eventos y jugadores.
