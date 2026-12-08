@@ -2,7 +2,7 @@ Gráficos del bloque 4:
 
 Ejercicio 3: Fechas de nacimiento
 
-![Distribución de nacimientos](graficos/nacimientos.png.png)
+![Nacimientos](nacimientos.png.png)
 
 **Conclusiones:**
 - Febrero y junio presentan más nacimientos.
