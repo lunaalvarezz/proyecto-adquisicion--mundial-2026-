@@ -53,3 +53,21 @@
   pero disminuye su peso porcentual.
 - La ampliación del Mundial coincide con una menor
   concentración de jugadores en las cinco grandes ligas.
+
+  ---
+
+## Ejercicio 7: Dashboard interactivo de estadios
+
+<img src="dashboard.png" width="700">
+
+**Características del dashboard:**
+
+- Representación geográfica de los 16 estadios del Mundial.
+- El tamaño de las burbujas indica el número de partidos disputados.
+- La intensidad del color indica el número de goles marcados.
+- El selector permite filtrar los resultados por ronda del Mundial.
+
+El dashboard se ha desarrollado mediante Streamlit y Plotly,
+utilizando las coordenadas obtenidas de OpenStreetMap.
+
+Fuente de coordenadas: © OpenStreetMap contributors.
